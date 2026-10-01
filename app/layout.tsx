@@ -491,6 +491,7 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
         <meta name="google-site-verification" content="7wOZkZNq9Zr6DLFPZ8Vwuz1kCQr3MU8fNy_Jq6oH7_8" />
+        <meta name="google-site-verification" content="Et3XMWbEu-1uWfsnyk2cvSOXHkmBkS2RzG8bjI00D9k" />
         <meta name="theme-color" content="#1a73e8" />
         <meta name="apple-mobile-web-app-title" content="Mohd Haziq" />
         <meta name="application-name" content="Mohd Haziq" />
