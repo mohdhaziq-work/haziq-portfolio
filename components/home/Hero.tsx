@@ -43,10 +43,10 @@ export default function Hero() {
           </div>
           <AnimatedText as="div" delay={300} className="hidden lg:block">
             <div className="relative">
-              <div className="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 p-8 aspect-[4/3] flex flex-col justify-between text-white shadow-2xl">
-                <div className="flex items-center justify-between"><img src="/logo-haziq.svg" alt="Mohd Haziq monogram" className="w-12 h-12 rounded-xl"/><span className="text-xs tracking-widest uppercase text-blue-200">Builder dashboard</span></div>
-                <div><p className="text-3xl font-bold">One builder.<br/>Three platforms.</p><p className="text-slate-300 mt-3">Shipping useful products across Web, Android &amp; Desktop.</p></div>
-                <div className="grid grid-cols-3 gap-2">{['Web','Android','Desktop'].map(x=><span key={x} className="text-center rounded-xl bg-white/10 px-3 py-3 text-sm">{x}</span>)}</div>
+              <div className="rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50 via-white to-violet-50 p-8 aspect-[4/3] flex flex-col justify-between text-text-primary shadow-lg">
+                <div className="flex items-center justify-between"><img src="/logo-haziq.svg" alt="Mohd Haziq monogram" className="w-12 h-12 rounded-xl"/><span className="text-xs tracking-widest uppercase text-blue-700">Builder dashboard</span></div>
+                <div><p className="text-3xl font-bold">One builder.<br/>Three platforms.</p><p className="text-text-secondary mt-3">Shipping useful products across Web, Android &amp; Desktop.</p></div>
+                <div className="grid grid-cols-3 gap-2">{['Web','Android','Desktop'].map(x=><span key={x} className="text-center rounded-xl border border-blue-100 bg-white px-3 py-3 text-sm text-blue-800">{x}</span>)}</div>
               </div>
               <div className="absolute -bottom-6 -left-6 surface-card p-4 flex items-center gap-3 animate-float">
                 <div className="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center text-success font-bold text-sm">6+</div>
