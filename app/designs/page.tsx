@@ -230,7 +230,7 @@ export default function DesignsPage() {
           border: '1px solid #eee',
         }}>
           <h2 style={{ fontSize: '28px', fontWeight: 800, color: '#111', marginBottom: '12px' }}>
-            Like a style? Let's build it!
+            Like a style? Let&apos;s build it!
           </h2>
           <p style={{ fontSize: '16px', color: '#777', marginBottom: '28px', maxWidth: '440px', margin: '0 auto 28px', lineHeight: 1.6 }}>
             Pick any design and I will create a custom website for your business. Starting at Rs 2,500.

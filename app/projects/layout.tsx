@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Projects — Mohd Haziq Portfolio | Live Website Demos',
-  description: 'View live website projects built by Mohd Haziq. Restaurant website, coaching center website, gym website — each with unique design, animations, and real functionality. Mohd Haziq Web Developer portfolio projects.',
+  title: 'Projects',
+  description: 'Explore shipped web, Android and desktop applications by Mohd Haziq, alongside clearly labelled business website demos.',
   keywords: ['Mohd Haziq Projects', 'Haziq Portfolio Projects', 'Restaurant Website', 'Coaching Website', 'Gym Website', 'Web Developer Portfolio', 'Live Website Demos', 'Mohd Haziq Web Developer'],
   openGraph: {
-    title: 'Projects — Mohd Haziq Web Developer Portfolio',
+    title: 'Projects by Mohd Haziq',
     description: 'Live website projects by Mohd Haziq. Restaurant, coaching, and gym websites.',
     url: 'https://mohdhaziq-portfolio.onrender.com/projects',
   },

@@ -1,183 +1,36 @@
-/**
- * ╔══════════════════════════════════════════════════════════════╗
- * ║              AUTO-GENERATED FROM SITE-CONFIG                ║
- * ║                                                              ║
- * ║  ⚠️ IS FILE KO EDIT MAT KARO!                               ║
- * ║  ⚠️ SAB CHANGES 'config/site-config.ts' MEIN KARO           ║
- * ║  ⚠️ YE FILE CONFIG SE READ KARTA HAI                        ║
- * ╚══════════════════════════════════════════════════════════════╝
- */
+import { PERSONAL, SOCIAL_LINKS, CONTACT, WEBSITE, PRICING, IMAGES, FAQ } from '@/config/site-config'
 
-import {
-  PERSONAL,
-  SOCIAL_LINKS,
-  CONTACT,
-  WEBSITE,
-  PRICING,
-  IMAGES,
-  FAQ,
-  TESTIMONIALS,
-} from '@/config/site-config'
-
-// ==================== SITE ====================
-export const SITE = {
-  name: PERSONAL.fullName,
-  title: WEBSITE.title,
-  description: WEBSITE.description,
-  url: WEBSITE.url,
-  city: PERSONAL.city,
-  state: PERSONAL.state,
-  country: PERSONAL.country,
-  age: PERSONAL.age,
-  tagline: PERSONAL.tagline,
-} as const
-
-// ==================== SOCIAL ====================
-export const SOCIAL = {
-  github: SOCIAL_LINKS.github,
-  instagram: SOCIAL_LINKS.instagram,
-  linkedin: SOCIAL_LINKS.linkedin,
-  email: SOCIAL_LINKS.email,
-  twitter: SOCIAL_LINKS.twitter,
-  youtube: SOCIAL_LINKS.youtube,
-} as const
-
-// ==================== NAV ====================
+export const SITE = { name: PERSONAL.fullName, title: WEBSITE.title, description: WEBSITE.description, url: WEBSITE.url, city: PERSONAL.city, state: PERSONAL.state, country: PERSONAL.country, age: PERSONAL.age, tagline: 'Full-Stack Web & Android App Developer' } as const
+export const SOCIAL = { github: SOCIAL_LINKS.github, instagram: SOCIAL_LINKS.instagram, linkedin: SOCIAL_LINKS.linkedin, email: SOCIAL_LINKS.email, twitter: SOCIAL_LINKS.twitter, youtube: SOCIAL_LINKS.youtube } as const
+export const INSTAGRAM_URL = 'https://www.instagram.com/haziq.built'
 export const NAV_LINKS = [
-  { label: 'Home', href: '/' },
-  { label: 'About', href: '/about' },
-  { label: 'Projects', href: '/projects' },
-  { label: 'Services', href: '/services' },
-  { label: 'Designs', href: '/designs' },
-  { label: 'Free Mockup', href: '/free-mockup' },
-  { label: 'Blog', href: '/blog' },
-  { label: 'Tutorials', href: '/tutorials' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Projects', href: '/projects' }, { label: 'Services', href: '/services' },
+  { label: 'About', href: '/about' }, { label: 'Free Mockup', href: '/free-mockup' }, { label: 'Contact', href: '/contact' },
 ] as const
 
-// ==================== PROJECTS ====================
+const app = (id:string,title:string,category:string,status:string,summary:string,features:string[],techStack:string[],liveUrl:string|null,githubUrl:string|null,accent:string,bgColor:string) => ({ id,title,category,status,description:summary,longDescription:summary,features,techStack,liveUrl:liveUrl||'',githubUrl:githubUrl||'',thumbnail:'',accent,bgColor })
 export const PROJECTS = [
-  {
-    id: 'spice-garden',
-    title: 'Spice Garden',
-    category: 'Restaurant',
-    description: 'A luxury dining experience reimagined for the web. Royal Awadhi cuisine meets modern design with a gold-black aesthetic, digital menu, and seamless reservation system.',
-    longDescription: 'Spice Garden is a premium restaurant website built to convert hungry visitors into paying customers. Featuring a royal gold-and-black theme, an interactive digital menu with Veg/Non-Veg filters, auto-rotating testimonials, and a smart newsletter system. Every element is designed to make the user feel the luxury before they even walk through the door.',
-    techStack: ['Tailwind CSS', 'AOS Animations', 'Vanilla JS', 'Google Fonts'],
-    features: ['Digital Menu with Filters', 'Testimonial Slider', 'Newsletter Integration', 'Multi-Page Layout', 'SEO Optimized', 'Mobile Responsive'],
-    liveUrl: 'https://mohdhaziq-work.github.io/spice-garden-restaurant/',
-    githubUrl: 'https://github.com/mohdhaziq-work/spice-garden-restaurant',
-    thumbnail: IMAGES.projectThumbnails.spiceGarden,
-    accent: '#d4af37',
-    bgColor: '#0c0a09',
-  },
-  {
-    id: 'success-academy',
-    title: 'Success Academy',
-    category: 'Education',
-    description: 'An enterprise-grade educational portal with student dashboards, admin management, and a multi-step admission system. Trust through technology.',
-    longDescription: 'Success Academy redefines how coaching centers present themselves online. It features a complete student portal with login system, multi-step admission form, admin dashboard for managing students and requests, and a LocalStorage-based CRUD database. The design follows enterprise SaaS patterns to build instant credibility.',
-    techStack: ['Alpine.js', 'Tailwind CSS', 'LocalStorage DB', 'CSS Architecture'],
-    features: ['Multi-Step Admission Form', 'Student/Admin Login Portal', 'CRUD Database System', 'Role-Based Dashboard', 'Enterprise CSS System', 'Progressive UX'],
-    liveUrl: 'https://mohdhaziq-work.github.io/success-academy-coaching/',
-    githubUrl: 'https://github.com/mohdhaziq-work/success-academy-coaching',
-    thumbnail: IMAGES.projectThumbnails.successAcademy,
-    accent: '#2563eb',
-    bgColor: '#f8fafc',
-  },
-  {
-    id: 'power-fitness',
-    title: 'Power Fitness',
-    category: 'Fitness',
-    description: 'An aggressive, high-energy gym website with neon-dark aesthetics, BMI calculator, membership pricing, and a member console. Designed to convert.',
-    longDescription: 'Power Fitness is built around one goal: conversion. The neon-red-on-black design creates urgency and excitement. It features a functional BMI calculator, three-tier membership pricing, a member dashboard console, and component-based architecture with dynamic sidebar injection. Every pixel is optimized to turn visitors into members.',
-    techStack: ['Alpine.js', 'Component Architecture', 'Tailwind CSS', 'Custom Design System'],
-    features: ['BMI Calculator Tool', '3-Tier Pricing System', 'Member Dashboard Console', 'Component Injection System', 'Glassmorphism Sidebar', 'Neon Dark Theme'],
-    liveUrl: 'https://mohdhaziq-work.github.io/power-fitness-gym/',
-    githubUrl: 'https://github.com/mohdhaziq-work/power-fitness-gym',
-    thumbnail: IMAGES.projectThumbnails.powerFitness,
-    accent: '#ff3e3e',
-    bgColor: '#000000',
-  },
+  app('myvault','MyVault','Web · Android · Windows Desktop','Live','A cross-platform, end-to-end encrypted personal workspace, project tracker, and private credential vault built for speed and complete privacy. Data is encrypted client-side before it ever leaves the device and syncs seamlessly across Web, Native Android, and Windows Desktop.', ['Client-side AES-256 encryption before cloud sync','Offline-first Android app (Kotlin + Jetpack Compose)','Next.js dashboard and Windows Electron build','Projects, encrypted vault, notes and reminders','Real-time Firebase cloud sync'], ['Next.js','TypeScript','Kotlin','Jetpack Compose','Electron','Firebase','AES-256 E2EE'],'https://myvault-seven-brown.vercel.app/',null,'#7559e8','#f3f0ff'),
+  app('home-cast','Home Cast','Web App · Android Companion','Live','A zero-friction second-screen TV casting and phone remote control system. Open the web screen on a TV to display a live QR code, scan from a phone for instant pairing, and manage connected phones from one device panel.', ['Instant QR phone-to-TV pairing','Real-time multi-device session sync','Browser support plus Android companion APK','Low-latency remote command channel over HTTPS'], ['JavaScript','Web Camera QR Scanner','Real-Time Cloud Sync','Android Companion App','HTML5 / CSS3'],'https://home-cast.onrender.com/', 'https://github.com/haziqcodes/home-cast','#0a84a5','#e9faff'),
+  app('coda-play','Coda Play','Web App · Media Utility','Live','A clean, ad-free browser audio playlist utility that extracts and organizes audio from long and short videos across 1,000+ supported sites, including playlists, into a private local listening library.', ['Audio extraction from supported video sites and playlists','Ad-free local playback and queue management','Private browser library sync with one-time library code','Lightweight browser-first interface'], ['Node.js','JavaScript','Media Extraction Pipeline','HTML5 Audio','CSS3'],'https://coda-play.onrender.com/',null,'#ca6a31','#fff3e9'),
+  app('class10-learning-hub','Class 10 Learning Hub','EdTech · Web Platform','Live','A free, all-in-one CBSE/NCERT Class 10 study platform covering six core subjects for students and teachers, with an integrated Classroom Smart Board mode.', ['Six CBSE/NCERT subjects including Artificial Intelligence','Smart slides, notes, mind maps, quizzes and PYQs','Classroom Smart Board presentation mode','Mobile-responsive with no login friction'], ['HTML5','CSS3','JavaScript','Responsive UI'],'https://class10-learning-hub.onrender.com/','https://github.com/mohdhaziq-work/class10-learning-hub','#2563eb','#eef4ff'),
+  app('bridgen','Bridgen — 24/7 Cloud Project Agent','AI Automation · Web App','Preview · Demo on Request','An autonomous cloud-hosted software project agent with human-in-the-loop safety. Users describe an idea, approve the execution plan, and the cloud agent builds, tests, and runs security checks asynchronously.', ['Natural-language idea to structured architecture plan','Human approval gate before execution','Asynchronous cloud build, testing and verification','Real-time status and project tracking dashboard'], ['Next.js','TypeScript','Firebase','Cloud Agent Workflows','REST APIs'],'',null,'#14816d','#eaf8f4'),
+  app('screenshot-organizer','Screenshot Organizer','Android App · Privacy Utility','Android APK · Demo on Request','A private, offline-first Android library that indexes printed text with on-device OCR so users can search screenshots, group them into smart collections, and keep images off the cloud.', ['Offline on-device OCR text search','Smart collections and tag-based organization','Privacy-first local storage','Native Android build distributed via signed APK'], ['Android','On-Device OCR','Offline-First Local Storage','Material UI'],'',null,'#b3547a','#fff0f6'),
 ] as const
-
-// ==================== SERVICES ====================
-export const SERVICES = [
-  {
-    id: PRICING.plans[0].id,
-    name: PRICING.plans[0].name,
-    price: `${PRICING.currency}${PRICING.plans[0].price}`,
-    period: 'one-time',
-    description: PRICING.plans[0].description,
-    icon: 'rocket' as const,
-    features: [...PRICING.plans[0].features],
-    popular: PRICING.plans[0].popular,
-    cta: 'Get Started',
-  },
-  {
-    id: PRICING.plans[1].id,
-    name: PRICING.plans[1].name,
-    price: `${PRICING.currency}${PRICING.plans[1].price}`,
-    period: 'one-time',
-    description: PRICING.plans[1].description,
-    icon: 'briefcase' as const,
-    features: [...PRICING.plans[1].features],
-    popular: PRICING.plans[1].popular,
-    cta: 'Most Popular',
-  },
-  {
-    id: PRICING.plans[2].id,
-    name: PRICING.plans[2].name,
-    price: `${PRICING.currency}${PRICING.plans[2].price}`,
-    period: 'one-time',
-    description: PRICING.plans[2].description,
-    icon: 'crown' as const,
-    features: [...PRICING.plans[2].features],
-    popular: PRICING.plans[2].popular,
-    cta: 'Go Premium',
-  },
+export const DEMO_WEBSITES = [
+ app('spice-garden','Spice Garden Restaurant','Restaurant · Industry Demo','Industry Demo','A restaurant website concept showcasing a digital menu, reservations and a refined dining-focused design.',['Digital menu','Reservation-focused layout','Responsive design'],['HTML','CSS','JavaScript'],'https://mohdhaziq-work.github.io/spice-garden-restaurant/','https://github.com/mohdhaziq-work/spice-garden-restaurant','#d4af37','#0c0a09'),
+ app('success-academy','Success Academy Coaching','Education · Industry Demo','Industry Demo','A coaching website concept with admissions information, student portal concepts and clear course discovery.',['Course discovery','Admission flow concept','Responsive design'],['HTML','CSS','JavaScript'],'https://mohdhaziq-work.github.io/success-academy-coaching/','https://github.com/mohdhaziq-work/success-academy-coaching','#2563eb','#f8fafc'),
+ app('power-fitness','Power Fitness Gym','Fitness · Industry Demo','Industry Demo','A high-energy gym website concept with membership options and fitness tools.',['Membership pricing','BMI calculator','Responsive design'],['HTML','CSS','JavaScript'],'https://mohdhaziq-work.github.io/power-fitness-gym/','https://github.com/mohdhaziq-work/power-fitness-gym','#ff3e3e','#090909'),
 ] as const
-
-// ==================== STATS ====================
-export const STATS = [
-  { value: '3+', label: 'Live Projects' },
-  { value: '100%', label: 'Modern Tech' },
-  { value: '3+', label: 'Niches Covered' },
-  { value: '2hr', label: 'Response Time' },
-] as const
-
-// ==================== SKILLS ====================
+export const SERVICES = [0,1,2].map(i=>({ id:PRICING.plans[i].id,name:PRICING.plans[i].name,price:`${PRICING.currency}${PRICING.plans[i].price}`,period:'one-time',description:PRICING.plans[i].description,icon:(['rocket','briefcase','crown'] as const)[i],features:[...PRICING.plans[i].features],popular:PRICING.plans[i].popular,cta:i===1?'Most Popular':'Get Started' }))
+export const STATS = [{value:'6+',label:'Shipped Apps'},{value:'3+',label:'Business Demos'},{value:'3–14',label:'Days Delivery'},{value:'Web · Android · Desktop',label:'Full-Stack & Mobile'}] as const
 export const SKILLS = [
-  { category: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Tailwind CSS', 'Alpine.js'] },
-  { category: 'Design', items: ['UI/UX Design', 'Responsive Design', 'Figma', 'Glassmorphism', 'Dark Mode', 'Micro-Animations'] },
-  { category: 'Tools & AI', items: ['v0.dev', 'Lovable', 'Cursor', 'GitHub', 'Canva', 'Vercel', 'Firebase'] },
-  { category: 'Backend', items: ['Node.js', 'Next.js API', 'Firebase Firestore', 'LocalStorage DB', 'REST APIs'] },
+ {category:'Frontend',items:['Next.js','React','TypeScript','JavaScript','Tailwind CSS','HTML5','CSS3']},
+ {category:'Mobile & Desktop',items:['Android','Kotlin','Jetpack Compose','Electron (Windows Desktop)']},
+ {category:'Backend & Cloud',items:['Node.js','Next.js API Routes','Firebase (Firestore & Auth)','REST APIs','Offline-First SQLite','End-to-End Encryption (AES-256)']},
+ {category:'Design & Workflow',items:['Responsive UI/UX','Performance Optimization','Git & GitHub','Vercel Deployment']},
 ] as const
-
-// ==================== PROCESS ====================
-export const PROCESS_STEPS = [
-  { step: 1, title: 'Discovery Call', description: 'We discuss your business, goals, target audience, and what you need from your website.', icon: 'message-circle' },
-  { step: 2, title: 'Design & Prototype', description: 'I create a custom design mockup for your approval. Free of charge, no commitment.', icon: 'palette' },
-  { step: 3, title: 'Development', description: 'Your website gets built with modern tech, smooth animations, and mobile-first approach.', icon: 'code' },
-  { step: 4, title: 'Launch & Support', description: 'We go live! Plus, I provide post-launch support to make sure everything runs smoothly.', icon: 'rocket' },
-] as const
-
-// ==================== FAQ ====================
+export const PROCESS_STEPS = [{step:1,title:'Discovery',description:'Share your goals, audience and what the product needs to do.',icon:'message-circle'},{step:2,title:'Design',description:'Review a clear direction and homepage mockup before development.',icon:'palette'},{step:3,title:'Build & Test',description:'A responsive, production-minded build with functional flows.',icon:'code'},{step:4,title:'Launch',description:'Deploy, verify and hand over your live project.',icon:'rocket'}] as const
 export { FAQ }
-
-// ==================== TESTIMONIALS ====================
-export { TESTIMONIALS }
-
-// ==================== CONTACT ====================
-export const CONTACT_INFO = {
-  primaryContact: CONTACT.primaryContact,
-  responseTime: CONTACT.responseTime,
-  workingHours: CONTACT.workingHours,
-  workingDays: CONTACT.workingDays,
-  isAvailable: CONTACT.isAvailable,
-  dmMessage: CONTACT.dmMessage,
-  dmLink: `${CONTACT.primaryContact}?text=${encodeURIComponent(CONTACT.dmMessage)}`,
-} as const
-
-// ==================== IMAGES ====================
+export const CONTACT_INFO = {primaryContact:CONTACT.primaryContact,responseTime:CONTACT.responseTime,workingHours:CONTACT.workingHours,workingDays:CONTACT.workingDays,isAvailable:CONTACT.isAvailable,dmMessage:CONTACT.dmMessage,dmLink:`${CONTACT.primaryContact}?text=${encodeURIComponent(CONTACT.dmMessage)}`} as const
 export { IMAGES }

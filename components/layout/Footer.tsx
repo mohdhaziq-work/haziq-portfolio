@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { SITE, SOCIAL } from '@/lib/constants'
 import { NAV_LINKS } from '@/lib/constants'
-import { openInstagramDM } from '@/lib/instagram'
+import { INSTAGRAM_URL } from '@/lib/constants'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -23,17 +23,15 @@ export default function Footer() {
               <span className="font-bold text-lg text-text-primary tracking-tight">{SITE.name}</span>
             </Link>
             <p className="text-text-secondary text-body-sm leading-relaxed max-w-sm mb-6">
-              {SITE.age}-year-old Web Developer building high-converting websites that help local businesses grow digitally.
+              Full-Stack Web & Android App Developer building modern websites, web apps and native mobile products.
             </p>
             <div className="flex gap-3">
               {/* Instagram */}
-              <button
-                onClick={() => openInstagramDM()}
+              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"
                 className="w-10 h-10 rounded-lg bg-background border border-border flex items-center justify-center text-text-tertiary hover:text-accent hover:border-accent/30 transition-all"
-                aria-label="Instagram DM"
-              >
+                aria-label="Instagram DM">
                 <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
-              </button>
+              </a>
               {/* GitHub */}
               <a
                 href={SOCIAL.github}
@@ -69,6 +67,8 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li><Link href="/designs" className="text-text-secondary text-body-sm hover:text-accent transition-colors">Designs</Link></li>
+              <li><Link href="/blog" className="text-text-secondary text-body-sm hover:text-accent transition-colors">Blog</Link></li>
             </ul>
           </div>
 
@@ -77,13 +77,11 @@ export default function Footer() {
             <h4 className="font-semibold text-text-primary mb-4 text-body-sm">Get in Touch</h4>
             <ul className="space-y-3">
               <li>
-                <button
-                  onClick={() => openInstagramDM()}
-                  className="text-text-secondary text-body-sm hover:text-accent transition-colors flex items-center gap-2"
-                >
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer"
+                  className="text-text-secondary text-body-sm hover:text-accent transition-colors flex items-center gap-2">
                   <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg>
-                  Instagram DM
-                </button>
+                  Instagram DM ↗
+                </a>
               </li>
               <li>
                 <a href={SOCIAL.email} className="text-text-secondary text-body-sm hover:text-accent transition-colors flex items-center gap-2">
@@ -118,12 +116,6 @@ export default function Footer() {
             Designed in India
           </p>
         </div>
-        {/* SEO: Footer keywords for search engines */}
-        <p className="sr-only">
-          Mohd Haziq Web Developer Portfolio. Professional website development services.
-          Restaurant website, coaching website, gym website, business website.
-          Hire Mohd Haziq — affordable web developer.
-        </p>
       </div>
     </footer>
   )

@@ -21,9 +21,6 @@ export default function AIAssistant() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
 
-  // Hide the floating widget for the admin (they use the full-screen chat page)
-  // and on the full-screen chat route itself.
-  if (isAdmin || pathname === '/admin/chat') return null
   const [input, setInput] = useState('')
   const [messages, setMessages] = useState<Msg[]>([
     {
@@ -74,6 +71,9 @@ export default function AIAssistant() {
       setLoading(false)
     }
   }
+
+  // Hide the floating widget for the admin and full-screen chat route, after all hooks run.
+  if (isAdmin || pathname === '/admin/chat') return null
 
   return (
     <>

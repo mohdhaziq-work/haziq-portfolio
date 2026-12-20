@@ -17,19 +17,11 @@ export default function Hero() {
               Available for projects
             </AnimatedText>
             <AnimatedText as="h1" delay={100} className="text-display-xl md:text-display-xl text-text-primary mb-6 text-balance">
-              I build websites that{' '}
+              I build digital products that{' '}
               <span className="text-accent">bring customers</span> to your door.
             </AnimatedText>
-            {/* SEO: Hidden semantic description for search engines */}
-            <p className="sr-only">
-              Mohd Haziq is a professional Web Developer specializing in business websites, restaurant websites,
-              coaching center websites, gym websites, and custom web applications. Built with Next.js, React,
-              Tailwind CSS. Affordable website development starting at Rs 2,500. Hire Mohd Haziq for your next
-              project. Free mockup available. Haziq Portfolio — view live projects and get started today.
-            </p>
             <AnimatedText as="p" delay={200} className="text-body-lg text-text-secondary max-w-xl mb-10 leading-relaxed">
-              {SITE.age}-year-old Web Developer. I build modern, fast, and high-converting websites 
-              that help local businesses grow digitally and bring in more customers.
+              Full-Stack Web & Android App Developer building fast business websites, custom web apps, and native mobile applications.
             </AnimatedText>
             <AnimatedText as="div" delay={300} className="flex flex-col sm:flex-row gap-4">
               <a href="/projects" className="btn-primary px-8 py-4 text-body-md">
@@ -51,16 +43,13 @@ export default function Hero() {
           </div>
           <AnimatedText as="div" delay={300} className="hidden lg:block">
             <div className="relative">
-              <div className="elevated-card p-0 overflow-hidden aspect-[4/3] placeholder-image">
-                <div className="w-full h-full flex flex-col items-center justify-center gap-4">
-                  <div className="w-20 h-20 bg-accent/10 rounded-2xl flex items-center justify-center">
-                    <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="1.5" className="text-accent"><path d="M14.25 9.75 16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z"/></svg>
-                  </div>
-                  <p className="text-text-tertiary text-body-sm">Your photo here</p>
-                </div>
+              <div className="rounded-3xl bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950 p-8 aspect-[4/3] flex flex-col justify-between text-white shadow-2xl">
+                <div className="flex items-center justify-between"><img src="/logo-haziq.svg" alt="Mohd Haziq monogram" className="w-12 h-12 rounded-xl"/><span className="text-xs tracking-widest uppercase text-blue-200">Builder dashboard</span></div>
+                <div><p className="text-3xl font-bold">One builder.<br/>Three platforms.</p><p className="text-slate-300 mt-3">Shipping useful products across Web, Android &amp; Desktop.</p></div>
+                <div className="grid grid-cols-3 gap-2">{['Web','Android','Desktop'].map(x=><span key={x} className="text-center rounded-xl bg-white/10 px-3 py-3 text-sm">{x}</span>)}</div>
               </div>
               <div className="absolute -bottom-6 -left-6 surface-card p-4 flex items-center gap-3 animate-float">
-                <div className="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center text-success font-bold text-sm">3+</div>
+                <div className="w-10 h-10 bg-success/10 rounded-lg flex items-center justify-center text-success font-bold text-sm">6+</div>
                 <div>
                   <p className="font-semibold text-text-primary text-body-sm">Projects</p>
                   <p className="text-caption text-text-tertiary">Live & Deployed</p>

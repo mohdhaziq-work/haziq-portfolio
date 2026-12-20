@@ -14,10 +14,10 @@ const SECONDARY_URL = 'https://mohdhaziq-portfolio.vercel.app'
 export const metadata: Metadata = {
   metadataBase: new URL(PRIMARY_URL),
   title: {
-    default: 'Mohd Haziq - Web Developer | Professional Website Designer India',
-    template: '%s | Mohd Haziq Portfolio',
+    default: 'Mohd Haziq — Full-Stack Web & Android App Developer',
+    template: '%s | Mohd Haziq',
   },
-  description: 'Mohd Haziq is a professional Web Developer from Sultanpur, India who builds high-converting websites for businesses. Restaurant websites, coaching websites, gym websites, and custom business websites. Affordable, fast, mobile-friendly. Get a free mockup today.',
+  description: 'Full-stack web and Android app developer building fast business websites, custom web apps and native mobile products.',
   keywords: [
     // Name variations - CRITICAL
     'Mohd Haziq',
@@ -319,27 +319,6 @@ const jsonLdService = {
     addressRegion: 'Uttar Pradesh',
     addressCountry: 'IN',
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    reviewCount: '37',
-    bestRating: '5',
-    worstRating: '1',
-  },
-  review: [
-    {
-      '@type': 'Review',
-      author: { '@type': 'Person', name: 'Muto\'s Studio' },
-      reviewRating: { '@type': 'Rating', ratingValue: '5' },
-      reviewBody: 'Haziq built us a beautiful wedding photography website. Fast, professional, and brought us new enquiries.',
-    },
-    {
-      '@type': 'Review',
-      author: { '@type': 'Person', name: 'Wings of Fire' },
-      reviewRating: { '@type': 'Rating', ratingValue: '5' },
-      reviewBody: 'Great website for our rooftop restaurant. Clean design, easy booking, more table reservations.',
-    },
-  ],
   serviceType: ['Web Development', 'Website Design', 'Frontend Development', 'Custom Website Development'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
