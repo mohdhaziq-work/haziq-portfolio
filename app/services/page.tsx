@@ -6,17 +6,13 @@ import AnimatedText from '@/components/ui/AnimatedText'
 import Link from 'next/link'
 import { openInstagramDM } from '@/lib/instagram'
 import { useRouter } from 'next/navigation'
-import { useAuth } from '@/lib/auth/AuthContext'
 
 export default function ServicesPage() {
-  const { requireLogin } = useAuth()
   const router = useRouter()
 
-  // Select a plan: require login first, then redirect to contact with plan preselected
+  // Select a plan: go straight to contact with plan preselected (zero login friction for clients!)
   const handlePlanSelect = (planId: string) => {
-    requireLogin(() => {
-      router.push(`/contact?plan=${planId}`)
-    })
+    router.push(`/contact?plan=${planId}`)
   }
 
   return (

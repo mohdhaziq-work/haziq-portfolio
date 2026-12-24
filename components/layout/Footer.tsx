@@ -67,8 +67,6 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              <li><Link href="/designs" className="text-text-secondary text-body-sm hover:text-accent transition-colors">Designs</Link></li>
-              <li><Link href="/blog" className="text-text-secondary text-body-sm hover:text-accent transition-colors">Blog</Link></li>
             </ul>
           </div>
 
