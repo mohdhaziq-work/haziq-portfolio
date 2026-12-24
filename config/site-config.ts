@@ -46,7 +46,7 @@ export const IMAGES = {
   favicon: '/favicon.ico',
 
   projectThumbnails: {
-    class10LearningHub: '/projects/class10-learning-hub.png',
+    class10LearningHub: '/projects/class10-learning-hub-live.png',
     spiceGarden: '/projects/spice-garden.png',
     successAcademy: '/projects/success-academy.png',
     powerFitness: '/projects/power-fitness.png',

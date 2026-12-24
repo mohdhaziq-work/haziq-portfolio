@@ -1,4 +1,31 @@
-import type {Metadata} from 'next'
-export const metadata:Metadata={title:'Let’s Build Your Project',description:'Tell me about your website, web app or Android project. Request a free homepage mockup and discuss scope, timeline and budget.',openGraph:{title:'Let’s Build Your Project',description:'Project inquiry for websites, web apps and Android applications.',url:'https://mohdhaziq-portfolio.onrender.com/contact'},alternates:{canonical:'https://mohdhaziq-portfolio.onrender.com/contact'}}
-const input='w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100'
-export default function ContactPage(){return <main className="pt-24"><section className="max-w-6xl mx-auto px-5 py-12"><div className="max-w-3xl"><p className="uppercase tracking-[.2em] text-xs font-bold text-blue-700">Project inquiry</p><h1 className="text-4xl md:text-6xl font-bold text-gray-950 mt-3">Let&apos;s Build Your Project</h1><p className="text-lg leading-8 text-gray-600 mt-5">Share a few details and your email app will open with a ready-to-send inquiry. No account or login required.</p></div><div className="grid lg:grid-cols-[1.2fr_.8fr] gap-8 mt-10"><form action="mailto:mohdhaziq1962@gmail.com" method="post" encType="text/plain" className="rounded-3xl border border-gray-200 bg-white p-6 md:p-9 shadow-sm"><div className="grid sm:grid-cols-2 gap-5"><label className="text-sm font-semibold text-gray-800">Name *<input className={`${input} mt-2`} name="Name" required minLength={2} maxLength={80} autoComplete="name" placeholder="Your name"/></label><label className="text-sm font-semibold text-gray-800">Business type *<input className={`${input} mt-2`} name="Business Type" required maxLength={100} placeholder="Restaurant, coaching, startup…"/></label><label className="text-sm font-semibold text-gray-800 sm:col-span-2">Budget tier *<select className={`${input} mt-2`} name="Budget Tier" required defaultValue=""><option value="" disabled>Select a budget range</option><option>₹2,500–₹6,000</option><option>₹6,000–₹12,000</option><option>₹12,000+</option><option>Not sure yet</option></select></label><label className="text-sm font-semibold text-gray-800 sm:col-span-2">Project details *<textarea className={`${input} mt-2 min-h-36`} name="Message" required minLength={10} maxLength={2000} placeholder="What would you like to build? Include key features and timing."/></label></div><button className="mt-6 rounded-xl bg-blue-700 px-6 py-3.5 text-white font-semibold hover:bg-blue-800" type="submit">Continue by Email ↗</button><p className="text-xs text-gray-500 mt-3">Your browser may ask which email app to use. You can also write directly to the email address alongside.</p></form><aside className="space-y-5"><div className="rounded-3xl border border-blue-100 bg-blue-50 p-7 text-gray-900"><h2 className="text-xl font-bold">Prefer a quick message?</h2><p className="text-gray-600 mt-2">Email or Instagram DM—both open directly.</p><a className="mt-5 block rounded-xl border border-blue-200 bg-white px-5 py-3 text-center font-semibold text-blue-700" href="mailto:mohdhaziq1962@gmail.com">Email: mohdhaziq1962@gmail.com</a><a className="mt-3 block rounded-xl border border-blue-200 bg-white px-5 py-3 text-center font-semibold text-blue-700" href="https://www.instagram.com/haziq.built" target="_blank" rel="noopener noreferrer">Instagram DM ↗</a></div><div className="rounded-3xl border border-blue-100 bg-blue-50 p-7"><h2 className="text-xl font-bold text-gray-900">Free homepage mockup</h2><p className="text-gray-600 mt-2">Explore a design direction before deciding to hire.</p><a href="/free-mockup" className="inline-block mt-4 font-semibold text-blue-700">Explore the free mockup →</a></div></aside></div></section></main>}
+import type { Metadata } from 'next'
+import ContactInquiryForm from '@/components/contact/ContactInquiryForm'
+
+export const metadata: Metadata = {
+  title: 'Let’s Build Your Project',
+  description:
+    'Tell me about your website, web app or Android project. Request a free homepage mockup and discuss scope, timeline and budget.',
+  openGraph: {
+    title: 'Let’s Build Your Project',
+    description: 'Project inquiry for websites, web apps and Android applications.',
+    url: 'https://mohdhaziq-portfolio.onrender.com/contact',
+  },
+  alternates: { canonical: 'https://mohdhaziq-portfolio.onrender.com/contact' },
+}
+
+export default function ContactPage() {
+  return (
+    <main className="pt-24">
+      <section className="max-w-6xl mx-auto px-5 py-12">
+        <div className="max-w-3xl">
+          <p className="uppercase tracking-[.2em] text-xs font-bold text-blue-700">Project inquiry</p>
+          <h1 className="text-4xl md:text-6xl font-bold text-gray-950 mt-3">Let&apos;s Build Your Project</h1>
+          <p className="text-lg leading-8 text-gray-600 mt-5">
+            Share a few details and send directly via Gmail, your email app, or Instagram DM. No account or login required.
+          </p>
+        </div>
+        <ContactInquiryForm />
+      </section>
+    </main>
+  )
+}
