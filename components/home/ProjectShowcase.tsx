@@ -61,11 +61,11 @@ export default function ProjectShowcase() {
               Interactive, mobile-first concept websites built to show real conversion features.
             </p>
           </div>
-          <Link href="/projects#spice-garden" className="font-semibold text-accent hover:underline">
+          <Link href="/projects#up-fsda-pharmacy" className="font-semibold text-accent hover:underline">
             Browse demos →
           </Link>
         </div>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {DEMO_WEBSITES.map((p) => (
             <a
               key={p.id}
