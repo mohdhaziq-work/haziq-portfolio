@@ -30,9 +30,9 @@ export default function Hero() {
             <p className="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-violet-200 md:text-sm">Full-stack · Web · Android</p>
             <h2 className="max-w-xl text-[clamp(1.55rem,4vw,2.8rem)] font-bold leading-[1.08] tracking-[-.045em] text-white">I build digital products that move businesses forward.</h2>
             <p className="mt-4 max-w-lg text-sm leading-7 text-white/60 md:text-base">Fast websites, custom web apps and native Android applications—designed with care and built to ship.</p>
-            <div className="mt-7 flex flex-wrap gap-2 md:gap-3">
-              <Link href="/projects" className="group inline-flex items-center gap-2 rounded-full bg-[#8b5cf6] px-4 py-3 text-sm font-bold text-white shadow-[0_10px_35px_rgba(139,92,246,.32)] transition hover:-translate-y-0.5 hover:bg-violet-500 md:px-6 md:py-3.5 md:text-base">Explore my work <span className="transition group-hover:translate-x-1" aria-hidden="true">↗</span></Link>
-              <button onClick={() => openInstagramDM('Hi Haziq, I would like to discuss a website or app project.')} className="rounded-full border border-white/25 bg-white/[.06] px-4 py-3 text-sm font-semibold text-white transition hover:border-white/50 hover:bg-white/10 md:px-6 md:py-3.5 md:text-base">Let&apos;s talk</button>
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <Link href="/projects" className="group inline-flex items-center gap-2 rounded-full bg-[#8b5cf6] px-5 py-3 text-sm font-bold text-white shadow-[0_10px_35px_rgba(139,92,246,.28)] transition hover:-translate-y-0.5 hover:bg-violet-500 md:px-6 md:py-3.5 md:text-base">View selected work <span className="transition group-hover:translate-x-1" aria-hidden="true">↗</span></Link>
+              <button onClick={() => openInstagramDM('Hi Haziq, I would like to discuss a website or app project.')} className="text-sm font-semibold text-white/70 underline decoration-white/30 underline-offset-4 transition hover:text-white">Message me</button>
             </div>
             <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-2 text-[11px] text-white/45 md:mt-9 md:text-xs"><span>Lucknow, India</span><span className="h-1 w-1 rounded-full bg-violet-300"/><span>Web · Android · Windows Desktop</span></div>
           </div>
