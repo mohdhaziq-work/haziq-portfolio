@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+              <div className="w-8 h-8 bg-violet-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-sm">H</span>
               </div>
               <span className="text-gray-900 font-medium">Mohd Haziq</span>
@@ -57,7 +57,7 @@ export default function PrivacyPolicyPage() {
                   <li key={section.id}>
                     <a
                       href={`#${section.id}`}
-                      className="block px-3 py-2 text-sm text-gray-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors"
+                      className="block px-3 py-2 text-sm text-gray-600 hover:text-violet-600 hover:bg-violet-50 rounded-lg transition-colors"
                     >
                       {section.title}
                     </a>
@@ -78,8 +78,8 @@ export default function PrivacyPolicyPage() {
                 <p className="text-base text-gray-500">
                   Last updated: {lastUpdated}
                 </p>
-                <div className="mt-4 p-4 bg-blue-50 border border-blue-100 rounded-xl">
-                  <p className="text-sm text-blue-800">
+                <div className="mt-4 p-4 bg-violet-50 border border-violet-100 rounded-xl">
+                  <p className="text-sm text-violet-800">
                     This Privacy Policy describes how Mohd Haziq Web Development collects, uses, and protects your personal information when you use our website and services.
                   </p>
                 </div>
@@ -119,7 +119,7 @@ export default function PrivacyPolicyPage() {
                     'Project details and requirements',
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-gray-700">
-                      <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0" />
+                      <span className="w-1.5 h-1.5 bg-violet-500 rounded-full mt-2 flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -140,7 +140,7 @@ export default function PrivacyPolicyPage() {
                     'Referring website addresses',
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-gray-700">
-                      <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0" />
+                      <span className="w-1.5 h-1.5 bg-violet-500 rounded-full mt-2 flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -190,9 +190,9 @@ export default function PrivacyPolicyPage() {
                     { icon: '👤', label: 'Full name' },
                     { icon: '🖼️', label: 'Profile picture URL' },
                   ].map((item, i) => (
-                    <div key={i} className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-center">
+                    <div key={i} className="bg-violet-50 border border-violet-100 rounded-xl p-4 text-center">
                       <span className="text-2xl block mb-2">{item.icon}</span>
-                      <span className="text-sm text-blue-800 font-medium">{item.label}</span>
+                      <span className="text-sm text-violet-800 font-medium">{item.label}</span>
                     </div>
                   ))}
                 </div>
@@ -265,8 +265,8 @@ export default function PrivacyPolicyPage() {
                     { title: 'Withdrawal', desc: 'You can withdraw consent at any time' },
                   ].map((item, i) => (
                     <div key={i} className="flex items-start gap-4 p-4 bg-gray-50 rounded-xl">
-                      <div className="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-blue-600 font-bold text-sm">{i + 1}</span>
+                      <div className="w-8 h-8 bg-violet-100 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-violet-600 font-bold text-sm">{i + 1}</span>
                       </div>
                       <div>
                         <p className="font-medium text-gray-900">{item.title}</p>
@@ -348,9 +348,9 @@ export default function PrivacyPolicyPage() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   If you have any questions about this Privacy Policy, please contact us:
                 </p>
-                <div className="bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 rounded-2xl p-6">
+                <div className="bg-gradient-to-br from-violet-50 to-violet-50 border border-violet-100 rounded-2xl p-6">
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-violet-600 rounded-xl flex items-center justify-center">
                       <span className="text-white font-bold text-lg">H</span>
                     </div>
                     <div>

@@ -18,7 +18,7 @@ export default function ContactPage() {
     <main className="pt-24">
       <section className="max-w-6xl mx-auto px-5 py-12">
         <div className="max-w-3xl">
-          <p className="uppercase tracking-[.2em] text-xs font-bold text-blue-700">Project inquiry</p>
+          <p className="uppercase tracking-[.2em] text-xs font-bold text-violet-700">Project inquiry</p>
           <h1 className="text-4xl md:text-6xl font-bold text-gray-950 mt-3">Let&apos;s Build Your Project</h1>
           <p className="text-lg leading-8 text-gray-600 mt-5">
             Share a few details and send directly via Gmail, your email app, or Instagram DM. No account or login required.

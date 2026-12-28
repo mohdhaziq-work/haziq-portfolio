@@ -3,7 +3,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 
 const INPUT_CLASS =
-  'w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-100'
+  'w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-gray-900 outline-none focus:border-violet-600 focus:ring-2 focus:ring-violet-100'
 
 const EMAIL = 'mohdhaziq1962@gmail.com'
 const INSTAGRAM = 'https://www.instagram.com/haziq.built'
@@ -79,8 +79,8 @@ export default function ContactInquiryForm() {
   }
 
   return (
-    <div className="grid lg:grid-cols-[1.2fr_.8fr] gap-8 mt-10">
-      <form onSubmit={openGmail} className="rounded-3xl border border-gray-200 bg-white p-6 md:p-9 shadow-sm">
+    <div className="grid w-full min-w-0 grid-cols-1 gap-8 mt-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,.8fr)]">
+      <form onSubmit={openGmail} className="min-w-0 rounded-3xl border border-gray-200 bg-white p-6 md:p-9 shadow-sm">
         <div className="grid sm:grid-cols-2 gap-5">
           <label className="text-sm font-semibold text-gray-800">
             Name *
@@ -143,7 +143,7 @@ export default function ContactInquiryForm() {
 
         <div className="mt-6 flex flex-wrap gap-3">
           <button
-            className="rounded-xl bg-blue-700 px-6 py-3.5 text-white font-semibold hover:bg-blue-800 transition-colors"
+            className="rounded-xl bg-violet-700 px-6 py-3.5 text-white font-semibold hover:bg-violet-800 transition-colors"
             type="submit"
           >
             Send via Gmail ↗
@@ -158,14 +158,14 @@ export default function ContactInquiryForm() {
           <button
             type="button"
             onClick={() => void copyText(buildSummary(), 'inquiry')}
-            className="rounded-xl border border-blue-200 bg-blue-50 px-5 py-3.5 text-blue-700 font-semibold hover:bg-blue-100 transition-colors"
+            className="rounded-xl border border-violet-200 bg-violet-50 px-5 py-3.5 text-violet-700 font-semibold hover:bg-violet-100 transition-colors"
           >
             {copiedInquiry ? 'Copied Inquiry ✓' : 'Copy Inquiry'}
           </button>
         </div>
 
         {statusMsg && (
-          <p role="status" className="mt-4 rounded-xl border border-blue-100 bg-blue-50 px-4 py-2.5 text-xs font-medium text-blue-800">
+          <p role="status" className="mt-4 rounded-xl border border-violet-100 bg-violet-50 px-4 py-2.5 text-xs font-medium text-violet-800">
             {statusMsg}
           </p>
         )}
@@ -174,20 +174,20 @@ export default function ContactInquiryForm() {
         </p>
       </form>
 
-      <aside className="space-y-5">
-        <div className="rounded-3xl border border-blue-100 bg-blue-50 p-7 text-gray-900">
+      <aside className="min-w-0 space-y-5">
+        <div className="rounded-3xl border border-violet-100 bg-violet-50 p-7 text-gray-900">
           <h2 className="text-xl font-bold">Prefer a quick message?</h2>
           <p className="text-gray-600 mt-2 text-sm">
             Direct email or Instagram DM — zero phone call pressure, fast replies.
           </p>
-          <div className="mt-5 rounded-xl border border-blue-200 bg-white p-3.5 flex items-center justify-between gap-2">
-            <a className="font-semibold text-sm text-blue-700 truncate" href={`mailto:${EMAIL}`}>
+          <div className="mt-5 rounded-xl border border-violet-200 bg-white p-3.5 flex items-center justify-between gap-2">
+            <a className="font-semibold text-sm text-violet-700 truncate" href={`mailto:${EMAIL}`}>
               {EMAIL}
             </a>
             <button
               type="button"
               onClick={() => void copyText(EMAIL, 'email')}
-              className="shrink-0 rounded-lg bg-blue-50 px-3 py-1.5 text-xs font-semibold text-blue-700 hover:bg-blue-100"
+              className="shrink-0 rounded-lg bg-violet-50 px-3 py-1.5 text-xs font-semibold text-violet-700 hover:bg-violet-100"
             >
               {copiedEmail ? 'Copied ✓' : 'Copy'}
             </button>
@@ -195,18 +195,18 @@ export default function ContactInquiryForm() {
           <button
             type="button"
             onClick={() => void openInstaWithCopy()}
-            className="mt-3 w-full rounded-xl bg-blue-700 px-5 py-3 text-center font-semibold text-white hover:bg-blue-800 transition-colors"
+            className="mt-3 w-full rounded-xl bg-violet-700 px-5 py-3 text-center font-semibold text-white hover:bg-violet-800 transition-colors"
           >
             DM on Instagram (@haziq.built) ↗
           </button>
         </div>
 
-        <div className="rounded-3xl border border-blue-100 bg-blue-50 p-7">
+        <div className="rounded-3xl border border-violet-100 bg-violet-50 p-7">
           <h2 className="text-xl font-bold text-gray-900">Free homepage mockup</h2>
           <p className="text-gray-600 mt-2 text-sm">
             See a live custom homepage direction for your business before paying anything.
           </p>
-          <a href="/free-mockup" className="inline-block mt-4 font-semibold text-blue-700 hover:underline">
+          <a href="/free-mockup" className="inline-block mt-4 font-semibold text-violet-700 hover:underline">
             Explore the free mockup →
           </a>
         </div>

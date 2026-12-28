@@ -520,7 +520,7 @@ export default function TutorialsPage() {
             {/* Mobile Tips */}
             <div className="elevated-card p-6">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
+                <div className="w-10 h-10 bg-violet-100 rounded-xl flex items-center justify-center">
                   <svg width="20" height="20" fill="none" stroke="#3b82f6" viewBox="0 0 24 24" strokeWidth="2">
                     <path d={getDeviceIcon('mobile')} />
                   </svg>

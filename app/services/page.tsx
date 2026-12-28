@@ -49,7 +49,7 @@ export default function ServicesPage() {
         <Section id="services-hero">
           <div className="text-center mb-16">
             <AnimatedText as="span" className="section-overline">Services</AnimatedText>
-            <AnimatedText as="h1" delay={100} className="text-display-lg text-text-primary mb-4">
+            <AnimatedText as="h1" delay={100} className="mx-auto max-w-4xl break-words text-4xl font-black leading-tight tracking-[-.05em] text-[#24182f] mb-4 md:text-6xl">
               Website Development by{' '}
               <span className="text-accent">Mohd Haziq</span>
             </AnimatedText>

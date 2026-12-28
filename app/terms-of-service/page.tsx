@@ -34,7 +34,7 @@ export default function TermsOfServicePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+              <div className="w-8 h-8 bg-violet-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-sm">H</span>
               </div>
               <span className="text-gray-900 font-medium">Mohd Haziq</span>
@@ -57,7 +57,7 @@ export default function TermsOfServicePage() {
                   <li key={section.id}>
                     <a
                       href={`#${section.id}`}
-                      className="block px-3 py-2 text-sm text-gray-600 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors"
+                      className="block px-3 py-2 text-sm text-gray-600 hover:text-violet-600 hover:bg-violet-50 rounded-lg transition-colors"
                     >
                       {section.title}
                     </a>
@@ -115,7 +115,7 @@ export default function TermsOfServicePage() {
                     'Website maintenance and support',
                   ].map((item, i) => (
                     <div key={i} className="flex items-start gap-3 p-3 bg-gray-50 rounded-lg">
-                      <svg className="w-5 h-5 text-blue-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-5 h-5 text-violet-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
                       <span className="text-sm text-gray-700">{item}</span>
@@ -132,8 +132,8 @@ export default function TermsOfServicePage() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   When you create an account with us through Google Sign-In, you must provide accurate and complete information. You are responsible for safeguarding your account and for all activities that occur under your account.
                 </p>
-                <div className="bg-blue-50 border border-blue-100 rounded-xl p-4">
-                  <p className="text-sm text-blue-800">
+                <div className="bg-violet-50 border border-violet-100 rounded-xl p-4">
+                  <p className="text-sm text-violet-800">
                     <strong>Important:</strong> You agree not to disclose your password to any third party. You must notify us immediately upon becoming aware of any breach of security or unauthorized use of your account.
                   </p>
                 </div>
@@ -203,7 +203,7 @@ export default function TermsOfServicePage() {
                     'We accept payments via bank transfer, UPI, or other agreed methods',
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-gray-700">
-                      <span className="w-1.5 h-1.5 bg-blue-500 rounded-full mt-2 flex-shrink-0" />
+                      <span className="w-1.5 h-1.5 bg-violet-500 rounded-full mt-2 flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -220,7 +220,7 @@ export default function TermsOfServicePage() {
                 </p>
                 <div className="space-y-3">
                   {[
-                    { plan: 'Starter Website', time: '3 business days', color: 'bg-blue-100 text-blue-800' },
+                    { plan: 'Starter Website', time: '3 business days', color: 'bg-violet-100 text-violet-800' },
                     { plan: 'Business Website', time: '7 business days', color: 'bg-green-100 text-green-800' },
                     { plan: 'Premium Website', time: '14 business days', color: 'bg-purple-100 text-purple-800' },
                   ].map((item, i) => (
@@ -315,9 +315,9 @@ export default function TermsOfServicePage() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   If you have any questions about these Terms, please contact us:
                 </p>
-                <div className="bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-100 rounded-2xl p-6">
+                <div className="bg-gradient-to-br from-violet-50 to-violet-50 border border-violet-100 rounded-2xl p-6">
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
+                    <div className="w-12 h-12 bg-violet-600 rounded-xl flex items-center justify-center">
                       <span className="text-white font-bold text-lg">H</span>
                     </div>
                     <div>
