@@ -2,10 +2,8 @@ import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import './globals.css'
 import LayoutShell from '@/components/layout/LayoutShell'
-import AIAssistant from '@/components/AIAssistant'
 import CookieConsent from '@/components/CookieConsent'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
-import BugReport from '@/components/BugReport'
 
 // ===== BOTH DOMAINS FOR GOOGLE INDEXING =====
 const PRIMARY_URL = 'https://mohdhaziq-portfolio.onrender.com'
@@ -14,10 +12,10 @@ const SECONDARY_URL = 'https://mohdhaziq-portfolio.vercel.app'
 export const metadata: Metadata = {
   metadataBase: new URL(PRIMARY_URL),
   title: {
-    default: 'Mohd Haziq - Web Developer | Professional Website Designer India',
-    template: '%s | Mohd Haziq Portfolio',
+    default: 'Mohd Haziq — Full-Stack Web & Android App Developer',
+    template: '%s | Mohd Haziq',
   },
-  description: 'Mohd Haziq is a professional Web Developer from Sultanpur, India who builds high-converting websites for businesses. Restaurant websites, coaching websites, gym websites, and custom business websites. Affordable, fast, mobile-friendly. Get a free mockup today.',
+  description: 'Full-stack web and Android app developer building fast business websites, custom web apps and native mobile products.',
   keywords: [
     // Name variations - CRITICAL
     'Mohd Haziq',
@@ -319,27 +317,6 @@ const jsonLdService = {
     addressRegion: 'Uttar Pradesh',
     addressCountry: 'IN',
   },
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '4.9',
-    reviewCount: '37',
-    bestRating: '5',
-    worstRating: '1',
-  },
-  review: [
-    {
-      '@type': 'Review',
-      author: { '@type': 'Person', name: 'Muto\'s Studio' },
-      reviewRating: { '@type': 'Rating', ratingValue: '5' },
-      reviewBody: 'Haziq built us a beautiful wedding photography website. Fast, professional, and brought us new enquiries.',
-    },
-    {
-      '@type': 'Review',
-      author: { '@type': 'Person', name: 'Wings of Fire' },
-      reviewRating: { '@type': 'Rating', ratingValue: '5' },
-      reviewBody: 'Great website for our rooftop restaurant. Clean design, easy booking, more table reservations.',
-    },
-  ],
   serviceType: ['Web Development', 'Website Design', 'Frontend Development', 'Custom Website Development'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -491,7 +468,8 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
         <meta name="google-site-verification" content="7wOZkZNq9Zr6DLFPZ8Vwuz1kCQr3MU8fNy_Jq6oH7_8" />
-        <meta name="theme-color" content="#1a73e8" />
+        <meta name="google-site-verification" content="Et3XMWbEu-1uWfsnyk2cvSOXHkmBkS2RzG8bjI00D9k" />
+        <meta name="theme-color" content="#171426" />
         <meta name="apple-mobile-web-app-title" content="Mohd Haziq" />
         <meta name="application-name" content="Mohd Haziq" />
         <meta name="author" content="Mohd Haziq" />
@@ -499,7 +477,7 @@ export default function RootLayout({
         <meta name="rating" content="general" />
         <meta name="revisit-after" content="3 days" />
         <meta property="og:site_name" content="Mohd Haziq Portfolio" />
-        <meta property="og:title" content="Mohd Haziq - Web Developer" />
+        <meta property="og:title" content="Mohd Haziq — Full-Stack Web & Android App Developer" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         {/* Critical: Tell Google this site name is "Mohd Haziq Portfolio" NOT "Render" */}
@@ -549,11 +527,7 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <LayoutShell>{children}</LayoutShell>
         </Suspense>
-        <Suspense fallback={null}>
-          <AIAssistant />
-        </Suspense>
         <CookieConsent />
-        <BugReport />
       </body>
     </html>
   )

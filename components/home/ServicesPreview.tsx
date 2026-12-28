@@ -6,21 +6,15 @@ import AnimatedText from '@/components/ui/AnimatedText'
 import Link from 'next/link'
 import { openInstagramDM } from '@/lib/instagram'
 import { useRouter } from 'next/navigation'
-import { useAuth } from '@/lib/auth/AuthContext'
 
 export default function ServicesPreview() {
-  const { requireLogin } = useAuth()
   const router = useRouter()
 
-  // Select a plan: require login first, then redirect to contact with plan preselected
-  const handlePlanSelect = (planId: string) => {
-    requireLogin(() => {
-      router.push(`/contact?plan=${planId}`)
-    })
-  }
+  // Visitors can request a plan directly; no account is required to discuss a project.
+  const handlePlanSelect = (planId: string) => router.push(`/contact?plan=${planId}`)
 
   return (
-    <Section id="services" background="surface" data-tour="services-section">
+    <Section id="services" background="surface" className="cinematic-paper" data-tour="services-section">
       <div className="text-center mb-16">
         <AnimatedText as="span" className="section-overline">Services</AnimatedText>
         <AnimatedText as="h2" delay={100} className="text-display-md text-text-primary mb-4">
@@ -34,14 +28,14 @@ export default function ServicesPreview() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {SERVICES.map((plan, index) => (
           <AnimatedText as="div" key={plan.id} delay={index * 150}>
-            <div className={`elevated-card p-8 flex flex-col h-full relative ${plan.popular ? 'ring-2 ring-accent' : ''}`}>
+            <div className={`elevated-card p-8 flex flex-col h-full relative ${plan.popular ? 'ring-2 ring-violet-300' : ''}`}>
               {plan.popular && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-accent text-white px-5 py-1 rounded-full text-caption font-bold uppercase tracking-wider">
+                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-violet-700 text-white px-5 py-1 rounded-full text-caption font-bold uppercase tracking-wider">
                   Most Popular
                 </span>
               )}
 
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 ${plan.popular ? 'bg-accent text-white' : 'bg-accent-light text-accent'}`}>
+              <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 ${plan.popular ? 'bg-violet-700 text-white' : 'bg-violet-100 text-violet-800'}`}>
                 {plan.icon === 'rocket' && <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>}
                 {plan.icon === 'briefcase' && <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>}
                 {plan.icon === 'crown' && <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7Z"/><path d="M5 16h14v2a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-2Z"/></svg>}
@@ -68,8 +62,8 @@ export default function ServicesPreview() {
                 onClick={() => handlePlanSelect(plan.id)}
                 className={`w-full py-3.5 rounded-full font-semibold text-body-sm transition-all duration-200 text-center ${
                   plan.popular
-                    ? 'bg-accent text-white hover:bg-accent-hover shadow-chip'
-                    : 'bg-accent-light text-accent hover:bg-accent-surface'
+                    ? 'bg-violet-700 text-white hover:bg-accent-hover shadow-chip'
+                    : 'bg-violet-100 text-violet-800 hover:bg-accent-surface'
                 }`}
               >
                 {plan.cta}

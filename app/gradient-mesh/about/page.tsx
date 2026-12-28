@@ -7,7 +7,7 @@ export default function GradientMeshAbout() {
     <div style={{ padding: '24px 20px', maxWidth: '900px', margin: '0 auto' }}>
       <div style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.15), rgba(236,72,153,0.15))', borderRadius: '24px', border: '1px solid rgba(139,92,246,0.2)', padding: '36px 28px', marginBottom: '24px' }}>
         <h1 style={{ color: '#fff', fontSize: '36px', fontWeight: 700, marginBottom: '16px' }}>About Us</h1>
-        <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '14px', lineHeight: 1.8, marginBottom: '12px' }}>We create fluid, organic designs that feel alive. Our work is inspired by nature's gradients — sunsets, oceans, and auroras.</p>
+        <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '14px', lineHeight: 1.8, marginBottom: '12px' }}>We create fluid, organic designs that feel alive. Our work is inspired by nature&apos;s gradients — sunsets, oceans, and auroras.</p>
         <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '14px', lineHeight: 1.8 }}>Every pixel flows into the next, creating seamless visual experiences that captivate and engage.</p>
       </div>
 

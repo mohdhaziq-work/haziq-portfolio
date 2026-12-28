@@ -1,69 +1,7 @@
 'use client'
-
-import { useState } from 'react'
-import { FAQ } from '@/lib/constants'
+import {useState} from 'react'
+import {FAQ} from '@/lib/constants'
 import Section from '@/components/ui/Section'
-import AnimatedText from '@/components/ui/AnimatedText'
-import { openInstagramDM } from '@/lib/instagram'
-
-export default function FAQSection() {
-  const [open, setOpen] = useState<number | null>(0)
-
-  return (
-    <Section id="faq" background="white">
-      <div className="text-center mb-14">
-        <AnimatedText as="span" className="section-overline">FAQ</AnimatedText>
-        <AnimatedText as="h2" delay={100} className="text-display-md text-text-primary mb-4">
-          Frequently Asked <span className="text-accent">Questions</span>
-        </AnimatedText>
-        <AnimatedText as="p" delay={200} className="text-body-lg text-text-secondary max-w-xl mx-auto">
-          Everything you need to know before getting started. Still have a question? Just DM me.
-        </AnimatedText>
-      </div>
-
-      <div className="max-w-3xl mx-auto space-y-4" data-tour="faq">
-        {FAQ.map((item, index) => {
-          const isOpen = open === index
-          return (
-            <div
-              key={item.question}
-              className={`elevated-card overflow-hidden transition-all duration-200 ${isOpen ? 'border-accent/30' : ''}`}
-            >
-              <button
-                onClick={() => setOpen(isOpen ? null : index)}
-                className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
-                aria-expanded={isOpen}
-              >
-                <span className="font-semibold text-text-primary text-body-md">{item.question}</span>
-                <svg
-                  width="20"
-                  height="20"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                  strokeWidth="2"
-                  className={`text-accent flex-shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`}
-                >
-                  <path d="m6 9 6 6 6-6" />
-                </svg>
-              </button>
-              {isOpen && (
-                <div className="px-6 pb-5 -mt-1 text-body-sm text-text-secondary leading-relaxed">
-                  {item.answer}
-                </div>
-              )}
-            </div>
-          )
-        })}
-      </div>
-
-      <div className="text-center mt-10">
-        <AnimatedText as="div" delay={300}>
-          <button onClick={() => openInstagramDM('Hi Haziq! I have a question about your services.')} className="btn-outline px-8 py-3 text-body-md">
-            Ask a Question
-          </button>
-        </AnimatedText>
-      </div>
-    </Section>
-  )
-}
+import Reveal from '@/components/ui/Reveal'
+import {openInstagramDM} from '@/lib/instagram'
+export default function FAQSection(){const[open,setOpen]=useState<number|null>(0);return <Section id="faq" background="white" className="cinematic-paper"><div className="mx-auto max-w-4xl"><Reveal><div className="mb-10 text-center"><p className="text-xs font-bold uppercase tracking-[.2em] text-violet-700">Good questions</p><h2 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#24182f] md:text-5xl">Before we build.</h2><p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-gray-600">A few things people often ask before kicking off a project.</p></div></Reveal><div className="space-y-3">{FAQ.map((item,i)=>{const yes=open===i;return <Reveal key={item.question} delay={i*45}><article className={`overflow-hidden rounded-2xl border bg-white transition ${yes?'border-violet-200 shadow-sm':'border-[#e8e0ea]'}`}><button type="button" onClick={()=>setOpen(yes?null:i)} className="flex w-full items-center justify-between gap-5 px-5 py-5 text-left" aria-expanded={yes}><span className="font-semibold text-[#24182f]">{item.question}</span><span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-violet-50 text-violet-700 transition ${yes?'rotate-45':''}`} aria-hidden>+</span></button>{yes&&<p className="px-5 pb-5 text-sm leading-7 text-gray-600">{item.answer}</p>}</article></Reveal>})}</div><div className="mt-8 text-center"><button onClick={()=>openInstagramDM('Hi Haziq! I have a question about your services.')} className="rounded-full border border-violet-200 bg-white px-5 py-3 text-sm font-semibold text-violet-800 hover:bg-violet-50">Ask another question ↗</button></div></div></Section>}

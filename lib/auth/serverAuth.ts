@@ -13,7 +13,6 @@ function getAdmin() {
   if (_admin) return _admin
   try {
     // dynamic import keeps this out of the client bundle
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
     const admin = require('firebase-admin')
     const serviceAccount = process.env.FIREBASE_SERVICE_ACCOUNT
     if (serviceAccount) {

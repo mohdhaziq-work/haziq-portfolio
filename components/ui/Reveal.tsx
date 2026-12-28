@@ -1,0 +1,3 @@
+'use client'
+import {useEffect,useRef,useState} from 'react'
+export default function Reveal({children,className='',delay=0}:{children:React.ReactNode;className?:string;delay?:number}){const ref=useRef<HTMLDivElement>(null);const[shown,setShown]=useState(true);useEffect(()=>{const node=ref.current;if(!node){setShown(true);return}if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){setShown(true);return}setShown(false);const observer=new IntersectionObserver(([entry])=>{if(entry.isIntersecting){window.setTimeout(()=>setShown(true),delay);observer.disconnect()}},{threshold:.12});observer.observe(node);return()=>observer.disconnect()},[delay]);return <div ref={ref} className={`${className} ${shown?'story-visible':'story-hidden'}`}>{children}</div>}

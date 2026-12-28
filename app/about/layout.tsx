@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'About Mohd Haziq — Web Developer, Website Builder',
+  title: 'About',
   description: 'About Mohd Haziq — a professional Web Developer who builds high-converting business websites. Self-taught developer specializing in Next.js, React, Tailwind CSS. Hire Mohd Haziq for restaurant, coaching, gym, and business websites.',
   keywords: ['About Mohd Haziq', 'Mohd Haziq Web Developer', 'Haziq Developer', 'Hire Mohd Haziq', 'Freelance Web Developer', 'Next.js Developer', 'React Developer'],
   openGraph: {

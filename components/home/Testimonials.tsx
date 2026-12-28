@@ -1,40 +1,4 @@
-'use client'
-
-import { TESTIMONIALS } from '@/lib/constants'
 import Section from '@/components/ui/Section'
-import AnimatedText from '@/components/ui/AnimatedText'
-
-export default function Testimonials() {
-  return (
-    <Section id="testimonials" background="surface">
-      <div className="text-center mb-14">
-        <AnimatedText as="span" className="section-overline">Testimonials</AnimatedText>
-        <AnimatedText as="h2" delay={100} className="text-display-md text-text-primary mb-4">
-          What My <span className="text-accent">Clients</span> Say
-        </AnimatedText>
-        <AnimatedText as="p" delay={200} className="text-body-lg text-text-secondary max-w-xl mx-auto">
-          Real feedback from businesses I&apos;ve built websites for.
-        </AnimatedText>
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6" data-tour="testimonials">
-        {TESTIMONIALS.map((t, index) => (
-          <AnimatedText as="div" key={t.name} delay={index * 150}>
-            <div className="elevated-card p-8 h-full flex flex-col">
-              <div className="text-accent text-lg mb-4 tracking-wider">
-                {'★'.repeat(t.rating)}
-              </div>
-              <p className="text-body-md text-text-secondary leading-relaxed mb-6 flex-1">
-                &ldquo;{t.text}&rdquo;
-              </p>
-              <div>
-                <div className="font-semibold text-text-primary">{t.name}</div>
-                <div className="text-caption text-text-tertiary">{t.business}</div>
-              </div>
-            </div>
-          </AnimatedText>
-        ))}
-      </div>
-    </Section>
-  )
-}
+import Reveal from '@/components/ui/Reveal'
+const proof=[['End-to-End Delivery','From design and code to hosting and launch.'],['Mobile-First Speed','Responsive interfaces designed for real phone use and quick loading.'],['Free Homepage Mockup Before You Pay','See a direction for your business before deciding to proceed.'],['Cross-Platform Capability','Websites, custom web apps and native Android applications.']]
+export default function Testimonials(){return <Section id="trust" background="surface" className="cinematic-paper"><div className="mx-auto max-w-7xl"><Reveal><div className="mb-10"><p className="text-xs font-bold uppercase tracking-[.2em] text-violet-700">What working together looks like</p><h2 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#24182f] md:text-5xl">Built to ship.<br/><span className="text-violet-700">Not just templates.</span></h2></div></Reveal><div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">{proof.map(([title,text],i)=><Reveal key={title} delay={i*70}><article className="h-full rounded-2xl border border-[#e6dfea] bg-white p-6"><span className="font-mono text-xs font-bold text-violet-700">0{i+1}</span><h3 className="mt-5 text-lg font-bold leading-snug text-[#24182f]">{title}</h3><p className="mt-3 text-sm leading-6 text-gray-600">{text}</p></article></Reveal>)}</div></div></Section>}

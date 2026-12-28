@@ -2,7 +2,6 @@
 
 import { usePathname } from 'next/navigation'
 import Header from '@/components/layout/Header'
-import Footer from '@/components/layout/Footer'
 import UserPanel from '@/components/layout/UserPanel'
 import LoginPopup from '@/components/auth/LoginPopup'
 import { AuthProvider } from '@/lib/auth/AuthContext'
@@ -35,7 +34,6 @@ export default function LayoutShell({ children }: { children: React.ReactNode })
       <TutorialProvider>
         <Header />
         <main>{children}</main>
-        <Footer />
         <UserPanel />
         <LoginPopup />
         <TourOverlay />

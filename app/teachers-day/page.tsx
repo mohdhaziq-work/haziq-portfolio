@@ -4,16 +4,21 @@ import { useState, useEffect } from 'react'
 import Image from 'next/image'
 
 const images = [
-  { src: '/td-landscape-1-blue-gold.png', title: 'Royal Blue & Gold', style: 'Classic Elegant' },
-  { src: '/td-landscape-2-white-minimal.png', title: 'White Minimal', style: 'Clean Minimalist' },
-  { src: '/td-landscape-3-indian-traditional.png', title: 'Indian Traditional', style: 'Cultural Festive' },
-  { src: '/td-landscape-4-pink-floral.png', title: 'Pink Floral', style: 'Floral Romance' },
-  { src: '/td-landscape-5-green-nature.png', title: 'Green Nature', style: 'Nature Garden' },
-  { src: '/td-landscape-6-purple-galaxy.png', title: 'Purple Galaxy', style: 'Space Cosmic' },
-  { src: '/td-landscape-7-chalkboard.png', title: 'Chalkboard', style: 'Classroom Classic' },
-  { src: '/td-landscape-8-neon-dark.png', title: 'Neon Glow', style: 'Modern Futuristic' },
-  { src: '/td-landscape-9-orange-warm.png', title: 'Sunset Warm', style: 'Warm Emotional' },
-  { src: '/td-landscape-10-red-rose.png', title: 'Red Rose', style: 'Floral Elegant' },
+  { src: '/td-landscape-1-blue-gold.jpg', title: 'Royal Blue & Gold', style: 'Classic Elegant' },
+  { src: '/td-landscape-2-white-minimal.jpg', title: 'White Minimal', style: 'Clean Minimalist' },
+  { src: '/td-landscape-3-indian-traditional.jpg', title: 'Indian Traditional', style: 'Cultural Festive' },
+  { src: '/td-landscape-4-pink-floral.jpg', title: 'Pink Floral', style: 'Floral Romance' },
+  { src: '/td-landscape-5-green-nature.jpg', title: 'Green Nature', style: 'Nature Garden' },
+  { src: '/td-landscape-6-purple-galaxy.jpg', title: 'Purple Galaxy', style: 'Space Cosmic' },
+  { src: '/td-landscape-7-chalkboard.jpg', title: 'Chalkboard', style: 'Classroom Classic' },
+  { src: '/td-landscape-8-neon-dark.jpg', title: 'Neon Glow', style: 'Modern Futuristic' },
+  { src: '/td-landscape-9-orange-warm.jpg', title: 'Sunset Warm', style: 'Warm Emotional' },
+  { src: '/td-landscape-10-red-rose.jpg', title: 'Red Rose', style: 'Floral Elegant' },
+  { src: '/td-board-1.jpg', title: 'Paper Flower Board', style: 'Board Decoration' },
+  { src: '/td-board-2.jpg', title: 'Heart Thank You', style: 'Board Decoration' },
+  { src: '/td-board-3.jpg', title: 'Smart Board Display', style: 'Board Decoration' },
+  { src: '/td-board-4.jpg', title: 'Message Tree', style: 'Board Decoration' },
+  { src: '/td-board-5.jpg', title: 'Garden Theme', style: 'Board Decoration' },
 ]
 
 export default function TeachersDayPage() {

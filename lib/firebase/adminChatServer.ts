@@ -35,7 +35,6 @@ let _admin: any = null
 function getAdmin(): any {
   if (_admin) return _admin
   try {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
     const admin = require('firebase-admin')
     const serviceAccount = process.env.FIREBASE_SERVICE_ACCOUNT
     if (!serviceAccount) return null
